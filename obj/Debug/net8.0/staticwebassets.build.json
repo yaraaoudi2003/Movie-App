@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "jukamBisRw1ghT6ZYWbDr3JN1FZR/u4iYVwvr2AwNPU=",
+  "Source": "MovieProject",
+  "BasePath": "_content/MovieProject",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MovieProject\\wwwroot",
+      "Source": "MovieProject",
+      "ContentRoot": "C:\\Users\\97158\\source\\repos\\MovieProject\\MovieProject\\wwwroot\\",
+      "BasePath": "_content/MovieProject",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\97158\\source\\repos\\MovieProject\\MovieProject\\wwwroot\\uploads\\profiles\\profile_1_20251013230051.jpg",
+      "SourceId": "MovieProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\97158\\source\\repos\\MovieProject\\MovieProject\\wwwroot\\",
+      "BasePath": "_content/MovieProject",
+      "RelativePath": "uploads/profiles/profile_1_20251013230051.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\profiles\\profile_1_20251013230051.jpg"
+    }
+  ]
+}

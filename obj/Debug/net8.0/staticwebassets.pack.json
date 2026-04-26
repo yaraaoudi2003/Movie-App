@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\97158\\source\\repos\\MovieProject\\MovieProject\\wwwroot\\uploads\\profiles\\profile_1_20251013230051.jpg",
+      "PackagePath": "staticwebassets\\uploads\\profiles\\profile_1_20251013230051.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MovieProject.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MovieProject.props",
+      "PackagePath": "build\\MovieProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MovieProject.props",
+      "PackagePath": "buildMultiTargeting\\MovieProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MovieProject.props",
+      "PackagePath": "buildTransitive\\MovieProject.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
