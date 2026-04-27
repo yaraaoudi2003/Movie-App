@@ -59,3 +59,4 @@ C:\Users\97158\source\repos\MovieProject\MovieProject\bin\Debug\net8.0\System.Co
 C:\Users\97158\source\repos\MovieProject\MovieProject\bin\Debug\net8.0\System.Management.dll
 C:\Users\97158\source\repos\MovieProject\MovieProject\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\97158\source\repos\MovieProject\MovieProject\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Management.dll
+C:\Users\97158\source\repos\MovieProject\MovieProject\obj\Debug\net8.0\MovieProject.sourcelink.json
